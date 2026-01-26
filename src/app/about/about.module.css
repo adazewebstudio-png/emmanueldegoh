@@ -1,0 +1,149 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.aboutHero {
+    padding: 160px 0 100px;
+    background: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.imageCol {
+    position: relative;
+}
+
+.imageFrame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/5;
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.1);
+}
+
+.profileImg {
+    object-fit: cover;
+}
+
+.imageCol::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 4px solid var(--secondary);
+    border-radius: 2rem;
+    top: 30px;
+    left: -30px;
+    z-index: -1;
+}
+
+.contentCol label {
+    color: var(--primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.contentCol h1 {
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+    color: #0f172a;
+}
+
+.highlight {
+    color: var(--primary);
+}
+
+.contentCol p {
+    font-size: 1.15rem;
+    color: #64748b;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+.badgeGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.badgeItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.badgeItem svg {
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.badgeItem strong {
+    display: block;
+    font-size: 1.2rem;
+    color: #0f172a;
+}
+
+.badgeItem span {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.mission {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.missionBox {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.missionBox h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.missionBox p {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #475569;
+}
+
+@media (max-width: 1000px) {
+    .grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .imageCol {
+        max-width: 500px;
+        margin: 0 auto 4rem;
+    }
+
+    .badgeItem {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+    .contentCol h1 {
+        font-size: 2.5rem;
+    }
+
+    .badgeGrid {
+        grid-template-columns: 1fr;
+    }
+}
