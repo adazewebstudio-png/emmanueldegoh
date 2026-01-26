@@ -17,19 +17,13 @@ const BLOG_POSTS: any = {
       <p>The real estate market in the Volta Region, particularly in Ho, is experiencing unprecedented growth. As the "Oxygen City" continues to develop, more people are looking to secure their piece of paradise here. However, buying land in Ghana requires diligence.</p>
       
       <h3>1. Title Verification</h3>
-      <p>The first and most critical step is to verify the title. Ensure the seller is the rightful owner and the land is not under litigation. Ghana's land tenure system can be complex, involving stool lands, family lands, and individual titles.</p>
+      <p>The first and most critical step is to verify the title. Ensure the seller is the rightful owner and the land is not under litigation.</p>
       
       <h3>2. Zoning and Land Use</h3>
-      <p>What do you intend to build? Check with the local planning authority in Ho to ensure the land is zoned for your intended use—whether residential, commercial, or agricultural.</p>
+      <p>What do you intend to build? Check with the local planning authority in Ho to ensure the land is zoned for your intended use.</p>
       
       <h3>3. Site Inspection</h3>
-      <p>Never buy land without a physical inspection. Check for soil quality, topography (especially in hilly areas of Ho), and accessibility to main roads and utilities like water and electricity.</p>
-      
-      <h3>4. Boundary Demarcation</h3>
-      <p>Ensure the pillars are correctly placed and the measurements match what is on the site plan. It's often advisable to bring your own surveyor for independent verification.</p>
-      
-      <h3>5. Community Reputation</h3>
-      <p>Talk to the locals. They often know the history of the land and can alert you to potential issues that might not be on paper.</p>
+      <p>Never buy land without a physical inspection. Check for soil quality, topography, and accessibility to utilities.</p>
     `
     },
     '2': {
@@ -40,16 +34,13 @@ const BLOG_POSTS: any = {
         image: '/images/listing-sample.jpg',
         category: 'Legal',
         content: `
-      <p>Renting or leasing property in Ghana is governed by the Rent Act. Both landlords and tenants have specific rights and responsibilities that are often overlooked until a dispute arises.</p>
+      <p>Renting or leasing property in Ghana is governed by the Rent Act. Both landlords and tenants have specific rights and responsibilities.</p>
       
       <h3>The Rent Control Card</h3>
-      <p>Every rented premises should have a rent control card. This tracks payments and ensures compliance with statutory regulations.</p>
-      
-      <h3>Advance Rent Payments</h3>
-      <p>Under Ghanaian law, it is technically illegal for a landlord to demand more than six months of rent in advance. While the market often dictates otherwise, knowing the legal baseline is crucial for negotiation.</p>
+      <p>Every rented premises should have a rent control card. This tracks payments and ensures compliance.</p>
       
       <h3>Maintenance Responsibilities</h3>
-      <p>Generally, the landlord is responsible for structural repairs, while the tenant handles day-to-day maintenance of the fittings. However, these details should always be clearly stated in the tenancy agreement.</p>
+      <p>Generally, the landlord is responsible for structural repairs, while the tenant handles day-to-day maintenance.</p>
     `
     }
 };
@@ -88,27 +79,18 @@ export default async function BlogPostPage({ params }: { params: Promise<{ id: s
                 <div className={styles.contentSection}>
                     <div className={styles.container}>
                         <div className={styles.layout}>
-                            <div className={styles.mainContent}>
+                            <main className={styles.mainContent}>
                                 <div
                                     className={styles.body}
                                     dangerouslySetInnerHTML={{ __html: post.content }}
                                 />
-
-                                <div className={styles.shareSection}>
-                                    <p>Share this article:</p>
-                                    <div className={styles.shareBtns}>
-                                        <button className={styles.shareBtn}><Facebook size={18} /></button>
-                                        <button className={styles.shareBtn}><Twitter size={18} /></button>
-                                        <button className={styles.shareBtn}><Linkedin size={18} /></button>
-                                    </div>
-                                </div>
-                            </div>
+                            </main>
 
                             <aside className={styles.sidebar}>
                                 <div className={styles.sidebarCard}>
-                                    <h3>Need Professional Guidance?</h3>
-                                    <p>Emmanuel Degoh can help you navigate the complexities of Ghanaian real estate with ease.</p>
-                                    <Link href="/contact" className={styles.ctaBtn}>Contact Emmanuel</Link>
+                                    <h3>Need Expert Advice?</h3>
+                                    <p>Contact Emmanuel Degoh for professional real estate guidance.</p>
+                                    <Link href="/contact" className={styles.ctaBtn}>Get in Touch</Link>
                                 </div>
                             </aside>
                         </div>
